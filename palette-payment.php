@@ -3,7 +3,7 @@
  * Plugin Name:       Palette Payment - پالت پیمنت | درگاه کارت‌به‌کارت هوشمند
  * Plugin URI:        https://palette.agency/
  * Description:       درگاه کارت‌به‌کارت ووکامرس با تأیید خودکار از پیامک بانک (اپ Palette SMS Relay)، ثبت فیش، مبلغ یکتا و چک‌اوت بلاکی.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            آژانس دیجیتال پالت
  * Author URI:        https://palette.agency/
  * License:           GPLv2 or later
@@ -19,7 +19,7 @@ defined('ABSPATH') || exit;
 define('PALETTE_PAYMENT_FILE', __FILE__);
 define('PALETTE_PAYMENT_DIR', plugin_dir_path(__FILE__));
 define('PALETTE_PAYMENT_URL', plugin_dir_url(__FILE__));
-const PALETTE_PAYMENT_PLUGIN_VERSION = '1.0.0';
+const PALETTE_PAYMENT_PLUGIN_VERSION = '1.0.1';
 const PALETTE_PAYMENT_MIN_PANEL      = '2.10.1';   // older Palette Panel has the unsafe built-in module and no hand-over guard
 
 

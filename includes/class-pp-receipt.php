@@ -76,12 +76,12 @@ class Palette_Payment_Receipt {
     private static function form($order) {
         $nonce = wp_create_nonce(self::NONCE);
         ?>
-        <form id="palette-c2c-form" enctype="multipart/form-data" style="display:grid;gap:12px">
+        <form id="palette-c2c-form" enctype="multipart/form-data" style="display:grid;gap:14px;max-width:520px">
             <label>۴ رقم آخر کارت واریزکننده
-                <input type="text" name="sender_card" inputmode="numeric" maxlength="16" dir="ltr" style="width:100%">
+                <input type="text" name="sender_card" inputmode="numeric" maxlength="16" dir="ltr" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;box-sizing:border-box">
             </label>
             <label>کد پیگیری / شماره ارجاع بانکی
-                <input type="text" name="tracking_code" inputmode="numeric" dir="ltr" style="width:100%">
+                <input type="text" name="tracking_code" inputmode="numeric" dir="ltr" style="width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;box-sizing:border-box">
             </label>
             <label>تصویر فیش (اختیاری، تا ۵ مگابایت)
                 <input type="file" name="receipt_file" accept="image/jpeg,image/png,image/webp,application/pdf">
@@ -90,7 +90,7 @@ class Palette_Payment_Receipt {
             <input type="hidden" name="order_id" value="<?php echo esc_attr($order->get_id()); ?>">
             <input type="hidden" name="order_key" value="<?php echo esc_attr($order->get_order_key()); ?>">
             <input type="hidden" name="nonce" value="<?php echo esc_attr($nonce); ?>">
-            <button type="submit" class="button alt" id="palette-c2c-btn">ثبت فیش واریز</button>
+            <button type="submit" class="button alt wp-element-button" id="palette-c2c-btn" style="padding:12px 18px;border-radius:8px;cursor:pointer">ثبت فیش واریز</button>
             <div id="palette-c2c-msg" role="status" style="display:none;padding:10px;border-radius:10px"></div>
         </form>
         <script>

@@ -4,7 +4,7 @@ Tags: woocommerce, card to card, payment gateway, iran
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Card-to-card gateway for WooCommerce with automatic confirmation from the bank SMS (Palette SMS Relay app).
@@ -17,5 +17,8 @@ Card-to-card gateway for WooCommerce with automatic confirmation from the bank S
 * Works side by side with Palette Panel 2.10.1+ (this plugin takes over card-to-card).
 
 == Changelog ==
+= 1.0.1 =
+Polished receipt form.
+
 = 1.0.0 =
 * First release: the card-to-card module of Palette Panel as a standalone plugin, with strict matching, replay protection, early-SMS parking, block checkout, protected receipts and full compatibility with Palette SMS Relay 1.0 / 1.1.
