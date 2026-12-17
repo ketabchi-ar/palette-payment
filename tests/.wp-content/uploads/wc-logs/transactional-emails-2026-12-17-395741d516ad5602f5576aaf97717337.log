@@ -1,0 +1,289 @@
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #11 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":11}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #11 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":11}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_processing_order" for order #11 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":11}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #13 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":13}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #13 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":13}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #15 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":15}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #15 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":15}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #17 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":17}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #17 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":17}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #19 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":19}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #19 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":19}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #21 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":21}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #21 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":21}
+2026-12-17T10:47:21+00:00 INFO Email "new_order" for order #23 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":23}
+2026-12-17T10:47:21+00:00 NOTICE Email "customer_on_hold_order" for order #23 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":23}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #25 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":25}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #25 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":25}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_processing_order" for order #25 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":25}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #27 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":27}
+2026-12-17T10:47:22+00:00 INFO Email "customer_on_hold_order" for order #27 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u9265","order":27}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #29 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":29}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #29 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":29}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #31 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":31}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #31 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":31}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_processing_order" for order #31 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":31}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #33 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":33}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #33 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":33}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #35 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":35}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #35 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":35}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #37 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":37}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #37 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":37}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #39 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":39}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #39 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":39}
+2026-12-17T10:47:22+00:00 INFO Email "new_order" for order #41 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":41}
+2026-12-17T10:47:22+00:00 NOTICE Email "customer_on_hold_order" for order #41 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":41}
+2026-12-17T10:47:23+00:00 INFO Email "new_order" for order #43 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":43}
+2026-12-17T10:47:23+00:00 INFO Email "customer_on_hold_order" for order #43 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u18946","order":43}
+2026-12-17T10:47:23+00:00 INFO Email "customer_processing_order" for order #43 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"u18946","order":43}
+2026-12-17T10:47:23+00:00 INFO Email "new_order" for order #45 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":45}
+2026-12-17T10:47:23+00:00 INFO Email "customer_on_hold_order" for order #45 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u20763","order":45}
+2026-12-17T10:47:23+00:00 INFO Email "new_order" for order #47 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":47}
+2026-12-17T10:47:23+00:00 NOTICE Email "customer_on_hold_order" for order #47 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":47}
+2026-12-17T10:47:24+00:00 INFO Email "new_order" for order #49 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":49}
+2026-12-17T10:47:24+00:00 NOTICE Email "customer_on_hold_order" for order #49 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":49}
+2026-12-17T10:47:24+00:00 INFO Email "new_order" for order #51 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":51}
+2026-12-17T10:47:24+00:00 INFO Email "customer_on_hold_order" for order #51 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u23465","order":51}
+2026-12-17T10:47:24+00:00 INFO Email "new_order" for order #53 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":53}
+2026-12-17T10:47:24+00:00 NOTICE Email "customer_processing_order" for order #53 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":53}
+2026-12-17T10:47:24+00:00 INFO Email "cancelled_order" for order #55 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"admin","order":55}
+2026-12-17T10:47:24+00:00 INFO Email "new_order" for order #57 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":57}
+2026-12-17T10:47:24+00:00 NOTICE Email "customer_on_hold_order" for order #57 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":57}
+2026-12-17T10:47:24+00:00 INFO Email "new_order" for order #59 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":59}
+2026-12-17T10:47:24+00:00 NOTICE Email "customer_on_hold_order" for order #59 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":59}
+2026-12-17T10:47:24+00:00 NOTICE Email "customer_processing_order" for order #57 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":57}
+2026-12-17T10:47:25+00:00 INFO Email "new_order" for order #61 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":61}
+2026-12-17T10:47:25+00:00 NOTICE Email "customer_on_hold_order" for order #61 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":61}
+2026-12-17T10:47:25+00:00 NOTICE Email "customer_processing_order" for order #61 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":61}
+2026-12-17T10:47:37+00:00 INFO Email "new_order" for order #63 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":63}
+2026-12-17T10:47:37+00:00 NOTICE Email "customer_on_hold_order" for order #63 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":63}
+2026-12-17T10:47:37+00:00 NOTICE Email "customer_processing_order" for order #63 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":63}
+2026-12-17T10:47:37+00:00 INFO Email "new_order" for order #65 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":65}
+2026-12-17T10:47:37+00:00 NOTICE Email "customer_on_hold_order" for order #65 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":65}
+2026-12-17T10:47:37+00:00 INFO Email "new_order" for order #67 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":67}
+2026-12-17T10:47:37+00:00 NOTICE Email "customer_on_hold_order" for order #67 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":67}
+2026-12-17T10:47:37+00:00 INFO Email "new_order" for order #69 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":69}
+2026-12-17T10:47:37+00:00 NOTICE Email "customer_on_hold_order" for order #69 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":69}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #71 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":71}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #71 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":71}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #73 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":73}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #73 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":73}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #75 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":75}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #75 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":75}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #77 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":77}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #77 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":77}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_processing_order" for order #77 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":77}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #79 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":79}
+2026-12-17T10:47:38+00:00 INFO Email "customer_on_hold_order" for order #79 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u9405","order":79}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #81 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":81}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #81 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":81}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #83 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":83}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #83 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":83}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_processing_order" for order #83 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":83}
+2026-12-17T10:47:38+00:00 INFO Email "new_order" for order #85 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":85}
+2026-12-17T10:47:38+00:00 NOTICE Email "customer_on_hold_order" for order #85 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":85}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #87 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":87}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_on_hold_order" for order #87 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":87}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #89 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":89}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_on_hold_order" for order #89 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":89}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #91 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":91}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_on_hold_order" for order #91 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":91}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #93 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":93}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_on_hold_order" for order #93 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":93}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_processing_order" for order #91 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":91}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #95 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":95}
+2026-12-17T10:47:39+00:00 INFO Email "customer_on_hold_order" for order #95 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u18679","order":95}
+2026-12-17T10:47:39+00:00 INFO Email "customer_processing_order" for order #95 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"u18679","order":95}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #97 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":97}
+2026-12-17T10:47:39+00:00 INFO Email "customer_on_hold_order" for order #97 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u20225","order":97}
+2026-12-17T10:47:39+00:00 INFO Email "new_order" for order #99 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":99}
+2026-12-17T10:47:39+00:00 NOTICE Email "customer_on_hold_order" for order #99 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":99}
+2026-12-17T10:47:40+00:00 INFO Email "new_order" for order #101 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":101}
+2026-12-17T10:47:40+00:00 NOTICE Email "customer_on_hold_order" for order #101 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":101}
+2026-12-17T10:47:40+00:00 INFO Email "new_order" for order #103 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":103}
+2026-12-17T10:47:40+00:00 INFO Email "customer_on_hold_order" for order #103 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u23967","order":103}
+2026-12-17T10:47:40+00:00 INFO Email "new_order" for order #105 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":105}
+2026-12-17T10:47:40+00:00 NOTICE Email "customer_processing_order" for order #105 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":105}
+2026-12-17T10:47:40+00:00 INFO Email "cancelled_order" for order #107 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"admin","order":107}
+2026-12-17T10:47:40+00:00 INFO Email "new_order" for order #109 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":109}
+2026-12-17T10:47:40+00:00 NOTICE Email "customer_on_hold_order" for order #109 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":109}
+2026-12-17T10:47:40+00:00 INFO Email "new_order" for order #111 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":111}
+2026-12-17T10:47:40+00:00 NOTICE Email "customer_on_hold_order" for order #111 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":111}
+2026-12-17T10:47:40+00:00 NOTICE Email "customer_processing_order" for order #109 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":109}
+2026-12-17T10:47:41+00:00 INFO Email "new_order" for order #113 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":113}
+2026-12-17T10:47:41+00:00 NOTICE Email "customer_on_hold_order" for order #113 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":113}
+2026-12-17T10:47:41+00:00 NOTICE Email "customer_processing_order" for order #113 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":113}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #115 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":115}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #115 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":115}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_processing_order" for order #115 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":115}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #117 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":117}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #117 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":117}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #119 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":119}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #119 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":119}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #121 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":121}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #121 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":121}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #123 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":123}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #123 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":123}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #125 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":125}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #125 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":125}
+2026-12-17T10:48:30+00:00 INFO Email "new_order" for order #127 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":127}
+2026-12-17T10:48:30+00:00 NOTICE Email "customer_on_hold_order" for order #127 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":127}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #129 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":129}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #129 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":129}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_processing_order" for order #129 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":129}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #131 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":131}
+2026-12-17T10:48:31+00:00 INFO Email "customer_on_hold_order" for order #131 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u9177","order":131}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #133 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":133}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #133 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":133}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #135 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":135}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #135 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":135}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_processing_order" for order #135 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":135}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #137 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":137}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #137 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":137}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #139 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":139}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #139 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":139}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #141 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":141}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #141 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":141}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #143 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":143}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #143 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":143}
+2026-12-17T10:48:31+00:00 INFO Email "new_order" for order #145 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":145}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_on_hold_order" for order #145 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":145}
+2026-12-17T10:48:31+00:00 NOTICE Email "customer_processing_order" for order #143 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":143}
+2026-12-17T10:48:32+00:00 INFO Email "new_order" for order #147 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":147}
+2026-12-17T10:48:32+00:00 INFO Email "customer_on_hold_order" for order #147 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u18205","order":147}
+2026-12-17T10:48:32+00:00 INFO Email "customer_processing_order" for order #147 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"u18205","order":147}
+2026-12-17T10:48:32+00:00 INFO Email "new_order" for order #149 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":149}
+2026-12-17T10:48:32+00:00 INFO Email "customer_on_hold_order" for order #149 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u20373","order":149}
+2026-12-17T10:48:32+00:00 INFO Email "new_order" for order #151 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":151}
+2026-12-17T10:48:32+00:00 NOTICE Email "customer_on_hold_order" for order #151 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":151}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #153 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":153}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_on_hold_order" for order #153 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":153}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #155 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":155}
+2026-12-17T10:48:33+00:00 INFO Email "customer_on_hold_order" for order #155 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u23645","order":155}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #157 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":157}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_processing_order" for order #157 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":157}
+2026-12-17T10:48:33+00:00 INFO Email "cancelled_order" for order #159 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"admin","order":159}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #161 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":161}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_on_hold_order" for order #161 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":161}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #163 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":163}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_on_hold_order" for order #163 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":163}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_processing_order" for order #161 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":161}
+2026-12-17T10:48:33+00:00 INFO Email "new_order" for order #165 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":165}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_on_hold_order" for order #165 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":165}
+2026-12-17T10:48:33+00:00 NOTICE Email "customer_processing_order" for order #165 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":165}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #11 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":11}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #11 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":11}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_processing_order" for order #11 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":11}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #13 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":13}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #13 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":13}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #15 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":15}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #15 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":15}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #17 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":17}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #17 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":17}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #19 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":19}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #19 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":19}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #21 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":21}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #21 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":21}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #23 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":23}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #23 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":23}
+2026-12-17T10:48:41+00:00 INFO Email "new_order" for order #25 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":25}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_on_hold_order" for order #25 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":25}
+2026-12-17T10:48:41+00:00 NOTICE Email "customer_processing_order" for order #25 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":25}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #27 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":27}
+2026-12-17T10:48:42+00:00 INFO Email "customer_on_hold_order" for order #27 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u9876","order":27}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #29 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":29}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #29 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":29}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #31 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":31}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #31 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":31}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_processing_order" for order #31 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":31}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #33 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":33}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #33 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":33}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #35 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":35}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #35 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":35}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #37 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":37}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #37 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":37}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #39 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":39}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #39 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":39}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #41 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":41}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_on_hold_order" for order #41 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":41}
+2026-12-17T10:48:42+00:00 NOTICE Email "customer_processing_order" for order #39 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":39}
+2026-12-17T10:48:42+00:00 INFO Email "new_order" for order #43 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":43}
+2026-12-17T10:48:42+00:00 INFO Email "customer_on_hold_order" for order #43 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u18519","order":43}
+2026-12-17T10:48:42+00:00 INFO Email "customer_processing_order" for order #43 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"u18519","order":43}
+2026-12-17T10:48:43+00:00 INFO Email "new_order" for order #45 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":45}
+2026-12-17T10:48:43+00:00 INFO Email "customer_on_hold_order" for order #45 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u20338","order":45}
+2026-12-17T10:48:43+00:00 INFO Email "new_order" for order #47 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":47}
+2026-12-17T10:48:43+00:00 NOTICE Email "customer_on_hold_order" for order #47 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":47}
+2026-12-17T10:48:43+00:00 INFO Email "new_order" for order #49 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":49}
+2026-12-17T10:48:43+00:00 NOTICE Email "customer_on_hold_order" for order #49 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":49}
+2026-12-17T10:48:43+00:00 INFO Email "new_order" for order #51 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":51}
+2026-12-17T10:48:43+00:00 INFO Email "customer_on_hold_order" for order #51 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u23234","order":51}
+2026-12-17T10:48:44+00:00 INFO Email "new_order" for order #53 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":53}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_processing_order" for order #53 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":53}
+2026-12-17T10:48:44+00:00 INFO Email "cancelled_order" for order #55 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"admin","order":55}
+2026-12-17T10:48:44+00:00 INFO Email "new_order" for order #57 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":57}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_on_hold_order" for order #57 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":57}
+2026-12-17T10:48:44+00:00 INFO Email "new_order" for order #59 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":59}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_on_hold_order" for order #59 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":59}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_processing_order" for order #57 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":57}
+2026-12-17T10:48:44+00:00 INFO Email "new_order" for order #61 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":61}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_on_hold_order" for order #61 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":61}
+2026-12-17T10:48:44+00:00 NOTICE Email "customer_processing_order" for order #61 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":61}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #167 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":167}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #167 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":167}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_processing_order" for order #167 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":167}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #169 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":169}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #169 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":169}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #171 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":171}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #171 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":171}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #173 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":173}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #173 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":173}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #175 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":175}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #175 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":175}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #177 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":177}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #177 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":177}
+2026-12-17T10:52:00+00:00 INFO Email "new_order" for order #179 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":179}
+2026-12-17T10:52:00+00:00 NOTICE Email "customer_on_hold_order" for order #179 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":179}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #181 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":181}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #181 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":181}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_processing_order" for order #181 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":181}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #183 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":183}
+2026-12-17T10:52:01+00:00 INFO Email "customer_on_hold_order" for order #183 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u9814","order":183}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #185 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":185}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #185 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":185}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #187 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":187}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #187 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":187}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_processing_order" for order #187 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":187}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #189 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":189}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #189 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":189}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #191 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":191}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #191 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":191}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #193 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":193}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #193 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":193}
+2026-12-17T10:52:01+00:00 INFO Email "new_order" for order #195 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":195}
+2026-12-17T10:52:01+00:00 NOTICE Email "customer_on_hold_order" for order #195 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":195}
+2026-12-17T10:52:02+00:00 INFO Email "new_order" for order #197 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":197}
+2026-12-17T10:52:02+00:00 NOTICE Email "customer_on_hold_order" for order #197 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":197}
+2026-12-17T10:52:02+00:00 NOTICE Email "customer_processing_order" for order #195 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":195}
+2026-12-17T10:52:02+00:00 INFO Email "new_order" for order #199 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":199}
+2026-12-17T10:52:02+00:00 INFO Email "customer_on_hold_order" for order #199 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u18925","order":199}
+2026-12-17T10:52:02+00:00 INFO Email "customer_processing_order" for order #199 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"u18925","order":199}
+2026-12-17T10:52:02+00:00 INFO Email "new_order" for order #201 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":201}
+2026-12-17T10:52:02+00:00 INFO Email "customer_on_hold_order" for order #201 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u20841","order":201}
+2026-12-17T10:52:02+00:00 INFO Email "new_order" for order #203 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":203}
+2026-12-17T10:52:02+00:00 NOTICE Email "customer_on_hold_order" for order #203 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":203}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #205 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":205}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_on_hold_order" for order #205 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":205}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #207 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":207}
+2026-12-17T10:52:03+00:00 INFO Email "customer_on_hold_order" for order #207 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"u23769","order":207}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #209 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":209}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_processing_order" for order #209 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":209}
+2026-12-17T10:52:03+00:00 INFO Email "cancelled_order" for order #211 sent CONTEXT: {"email_type":"cancelled_order","status":"sent","recipient":"admin","order":211}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #213 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":213}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_on_hold_order" for order #213 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":213}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #215 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":215}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_on_hold_order" for order #215 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":215}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_processing_order" for order #213 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":213}
+2026-12-17T10:52:03+00:00 INFO Email "new_order" for order #217 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":217}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_on_hold_order" for order #217 not sent: no_recipient CONTEXT: {"email_type":"customer_on_hold_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":217}
+2026-12-17T10:52:03+00:00 NOTICE Email "customer_processing_order" for order #217 not sent: no_recipient CONTEXT: {"email_type":"customer_processing_order","status":"skipped","recipient":"guest","reason":"no_recipient","order":217}

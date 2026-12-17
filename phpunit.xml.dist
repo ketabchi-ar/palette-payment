@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.0/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         cacheDirectory="tests/.phpunit.cache"
+         colors="true"
+         failOnWarning="false"
+         failOnRisky="false"
+         failOnDeprecation="false"
+         displayDetailsOnTestsThatTriggerWarnings="true">
+    <php>
+        <ini name="memory_limit" value="768M"/>
+        <ini name="display_errors" value="1"/>
+    </php>
+    <testsuites>
+        <testsuite name="palette-payment">
+            <directory suffix="Test.php">tests/cases</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
